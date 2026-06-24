@@ -1,0 +1,11 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\cordal]
+@="URL:Cordal Approval Links"
+"URL Protocol"=""
+
+[HKEY_CURRENT_USER\Software\Classes\cordal\DefaultIcon]
+@="__CORDAL_EXE__,0"
+
+[HKEY_CURRENT_USER\Software\Classes\cordal\shell\open\command]
+@="\"__CORDAL_URL_HANDLER__\" \"%1\""

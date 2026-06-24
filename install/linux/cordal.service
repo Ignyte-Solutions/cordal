@@ -1,0 +1,16 @@
+[Unit]
+Description=Cordal zero-knowledge workspace sync daemon
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=__CORDAL_SERVICE_ENV_FILE_SYSTEMD__
+ExecStart=__CORDAL_BIN__ watch --workspace ${CORDAL_WORKSPACE} --state-dir ${CORDAL_STATE_DIR} --api-base-url ${CORDAL_API_BASE_URL}
+Restart=on-failure
+RestartSec=5
+Environment=RUST_LOG=info
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

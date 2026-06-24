@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Cordal URL Handler
+NoDisplay=true
+MimeType=x-scheme-handler/__CORDAL_SCHEME__;
+Exec=__CORDAL_URL_HANDLER__ %u
+Terminal=false

@@ -1,0 +1,28 @@
+{
+  "name": "cordal",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Cordal - open daemon, protocol, and CLI for zero-knowledge developer workspace sync.",
+  "license": "MPL-2.0",
+  "packageManager": "pnpm@11.1.2",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ignyte-Solutions/cordal.git"
+  },
+  "scripts": {
+    "build": "pnpm -r build && cargo build --workspace",
+    "test": "pnpm -r test && cargo test --workspace",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "format": "prettier --write \"**/*.{md,json,jsonc,ts,mjs}\" && cargo fmt --all",
+    "macos-url-handler:smoke": "node scripts/macos-url-handler-smoke.mjs",
+    "linux-url-handler:smoke": "node scripts/linux-url-handler-smoke.mjs",
+    "release:test": "node scripts/package-release.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "prettier": "^3.7.4",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.15"
+  }
+}

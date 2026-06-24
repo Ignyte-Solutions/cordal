@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.cordal.daemon</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string>
+    <string>-c</string>
+    <string>set -a; . __CORDAL_SERVICE_ENV_FILE_SHELL__; set +a; exec __CORDAL_BIN_SHELL__ watch --workspace "$CORDAL_WORKSPACE" --state-dir "$CORDAL_STATE_DIR" --api-base-url "$CORDAL_API_BASE_URL"</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>${HOME}/Library/Logs/cordal-daemon.log</string>
+  <key>StandardErrorPath</key>
+  <string>${HOME}/Library/Logs/cordal-daemon.err.log</string>
+</dict>
+</plist>

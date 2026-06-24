@@ -1,0 +1,15 @@
+[package]
+name = "cordal-fs"
+version = "0.0.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+camino.workspace = true
+cordal-config.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile = "3.24.0"

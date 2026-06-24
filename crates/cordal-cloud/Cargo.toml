@@ -1,0 +1,20 @@
+[package]
+name = "cordal-cloud"
+version = "0.0.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+cordal-core.workspace = true
+cordal-db.workspace = true
+reqwest = { version = "0.12.24", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tungstenite.workspace = true
+
+[dev-dependencies]
+camino.workspace = true
+tempfile = "3.24.0"

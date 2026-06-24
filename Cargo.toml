@@ -1,0 +1,44 @@
+[workspace]
+members = [
+  "crates/cordal-cli",
+  "crates/cordal-daemon",
+  "crates/cordal-core",
+  "crates/cordal-crypto",
+  "crates/cordal-config",
+  "crates/cordal-db",
+  "crates/cordal-fs",
+  "crates/cordal-sync",
+  "crates/cordal-cloud",
+  "crates/cordal-os",
+  "crates/cordal-deps"
+]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+license = "MPL-2.0"
+repository = "https://github.com/Ignyte-Solutions/cordal"
+rust-version = "1.94"
+
+[workspace.dependencies]
+anyhow = "1.0.100"
+base64 = "0.22.1"
+camino = { version = "1.2.1", features = ["serde1"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+notify = "8.2.0"
+thiserror = "2.0.17"
+time = { version = "0.3.44", features = ["formatting", "macros", "parsing", "serde"] }
+tungstenite = { version = "0.29.0", default-features = true, features = ["rustls-tls-webpki-roots"] }
+uuid = { version = "1.19.0", features = ["v7", "serde"] }
+
+cordal-core = { path = "crates/cordal-core" }
+cordal-crypto = { path = "crates/cordal-crypto" }
+cordal-config = { path = "crates/cordal-config" }
+cordal-daemon = { path = "crates/cordal-daemon" }
+cordal-db = { path = "crates/cordal-db" }
+cordal-fs = { path = "crates/cordal-fs" }
+cordal-sync = { path = "crates/cordal-sync" }
+cordal-cloud = { path = "crates/cordal-cloud" }
+cordal-os = { path = "crates/cordal-os" }
+cordal-deps = { path = "crates/cordal-deps" }

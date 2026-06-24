@@ -1,0 +1,39 @@
+[package]
+name = "cordal-cli"
+version = "0.0.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "cordal"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+base64.workspace = true
+camino.workspace = true
+clap = { version = "4.5.53", features = ["derive"] }
+cordal-cloud.workspace = true
+cordal-config.workspace = true
+cordal-core.workspace = true
+cordal-crypto.workspace = true
+cordal-daemon.workspace = true
+cordal-db.workspace = true
+cordal-deps.workspace = true
+cordal-os.workspace = true
+cordal-sync.workspace = true
+serde_json.workspace = true
+sha2 = "0.10.9"
+tempfile = "3.24.0"
+time.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-service = "0.8.1"
+
+[dev-dependencies]
+assert_cmd = "2.1.1"
+cordal-db.workspace = true
+predicates = "3.1.3"
+sha1 = "0.10.6"

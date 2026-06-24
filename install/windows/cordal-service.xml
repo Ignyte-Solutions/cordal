@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<service>
+  <id>__CORDAL_SERVICE_ID__</id>
+  <name>Cordal Daemon</name>
+  <description>Cordal zero-knowledge workspace sync daemon</description>
+  <executable>__CORDAL_BIN__</executable>
+  <arguments>service-run --service-name "__CORDAL_SERVICE_ID__" --env-file "__CORDAL_SERVICE_ENV_FILE__"</arguments>
+  <startmode>Automatic</startmode>
+  <onfailure action="restart" delay="5 sec"/>
+</service>
